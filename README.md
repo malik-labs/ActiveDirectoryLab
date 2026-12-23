@@ -6,7 +6,7 @@
 
 I built a small company network on my own PC: a domain controller (**DC01**) running Active Directory, DNS and DHCP, and a Windows 11 workstation (**CLIENT01**) joined to the domain. This page walks through the build in 19 steps, with a screenshot of each stage. The red boxes and highlights mark what each screenshot proves. I then used the lab to work [8 helpdesk tickets](#helpdesk-tickets).
 
-> ☁️ **Next lab:** the cloud side of this setup is in my [Microsoft 365, Entra ID and Intune Lab](https://github.com/malik-labs/Microsoft365-Intune-Lab): a Microsoft 365 tenant, cloud users in Entra ID, and a Windows 11 PC joined to Entra ID and managed by Intune.
+> ☁️ 
 
 <p align="center">
 <img src="images/lab-diagram.png" alt="Lab diagram: DC01 and CLIENT01 connected through the VMnet2 host-only network"/>
